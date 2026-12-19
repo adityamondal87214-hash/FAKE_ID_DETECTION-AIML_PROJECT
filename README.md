@@ -1,6 +1,6 @@
-# Threat Intelligence Pipeline
+# FAKE_ID_DETECTION-AIML_PROJECT
 
-> Vulnerability prioritization for defense-sector patch management — because CVSS severity alone doesn't tell you what to patch first.
+> Based on `threat-intel-pipeline` — vulnerability prioritization for defense-sector patch management, because CVSS severity alone doesn't tell you what to patch first.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
@@ -127,11 +127,12 @@ Open the UI at **http://localhost:8080** (default login `airflow` / `airflow`), 
 
 ## Project structure
 
-threat-intel-pipeline/
+FAKE_ID_DETECTION-AIML_PROJECT/
 ├── src/threatintel/ # ingestion, scoring, storage
 ├── threatintel_dbt/ # dbt project (staging → mart, tests)
 ├── airflow/ # DAG, Dockerfile, docker-compose
 ├── tests/ # pytest suite
+├── screenshots/ # captured result screenshots
 ├── docs/images/ # README assets
 └── README.md
 

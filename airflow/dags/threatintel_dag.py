@@ -8,11 +8,12 @@ DBT_DIR = "/opt/airflow/threatintel_dbt"
 
 with DAG(
     dag_id="threatintel_pipeline",
-    description="Ingest CVEs, score them, then model and test with dbt.",
+    dag_display_name="FAKE_ID_DETECTION-AIML_PROJECT",
+    description="FAKE_ID_DETECTION-AIML_PROJECT: Ingest CVEs, score them, then model and test with dbt.",
     schedule="@daily",
     start_date=datetime(2026, 8, 1),
     catchup=False,
-    tags=["threat-intel"],
+    tags=["FAKE_ID_DETECTION-AIML_PROJECT", "threat-intel"],
 ) as dag:
 
     ingest = BashOperator(

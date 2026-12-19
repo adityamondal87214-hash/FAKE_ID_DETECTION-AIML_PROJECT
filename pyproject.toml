@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "threatintel"
+name = "FAKE_ID_DETECTION-AIML_PROJECT"
 version = "0.1.0"
-description = "Defence-sector cyber threat intelligence prioritization pipeline"
+description = "FAKE_ID_DETECTION-AIML_PROJECT (cloned from threat-intel-pipeline)"
 requires-python = ">=3.11"
 dependencies = [
     "requests>=2.31",
